@@ -1,0 +1,13 @@
+{
+    "products": [
+        {"name": "Samsung Galaxy A55", "price": 450, "total": 6},
+        {"name": "Lenovo IdeaPad 3", "price": 950, "total": 7},
+        {"name": "Logitech M90", "price": 25,  "total": 5}
+    ],
+
+    "sales": [
+        {"product": "Samsung Galaxy A55", "qty": 3},
+        {"product": "Logitech M90", "qty": 6},
+        {"product": "Lenovo IdeaPad 3", "qty": 3}
+    ]
+}
